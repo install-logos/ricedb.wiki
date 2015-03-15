@@ -4,7 +4,13 @@
 Trying to get an idea of the format followed for our 'Rices'.
 ```
 [RiceDex] - List Of All Software And Software Profiles
-    [software-name]
+    [userName.conf] - User config, tracks installed and active software:rices
+        active:
+            software1:rice3
+        non-active:
+            software1:rice1
+            software2:rice2
+    [software-name] - Software INDEX
         [rice0]
             [core-files]
                 [sysinfo.json]
