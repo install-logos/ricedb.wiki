@@ -1,8 +1,8 @@
 # Page of Ideas
 ### File Transfer and Unpacking
-Each 'Rice' is packed as a tar.xz on the server.
-Client downloads tar, gets unpacked to '.[softwareName]-rices' folder (or similar)
-Client can then make that 'Rice' active, config files get moved accordingly, 'Active Rices' tracking method, whatever is decided upon with that, gets updated so that the users software knows what 'Rices' are active.
+* Each 'Rice' is packed as a tar.xz on the server.
+* Client downloads tar, gets unpacked to '.[softwareName]-rices' folder (or similar)
+* Client can then make that 'Rice' active, config files get moved accordingly, 'Active Rices' tracking method, whatever is decided upon with that, gets updated so that the users software knows what 'Rices' are active.
 
 ### General Program Format Tree
 
