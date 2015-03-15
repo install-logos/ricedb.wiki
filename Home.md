@@ -4,7 +4,7 @@ _Please Note: This Wiki is a work in progress, much like our program._
 
 **Concept:**
 
-RiceDB is a python program in development for lo/g/os. It will be able download riced configuration files from external servers, and install them into selected directories, as selected by the user.
+RiceDB is a python program in development for lo/g/os, and is currently the main focus of the lo/g/os project. It will be able download riced configuration files from external servers, and install them into selected directories, as selected by the user.
 
 You will be able to install this on any distro. 
 
