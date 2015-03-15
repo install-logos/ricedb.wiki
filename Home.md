@@ -23,5 +23,6 @@ riceDB can:
 *  Search through pre-downloaded directories of uploaded configurations, similar to pacman.
 *  Download configurations directly.
 *  Install those configurations to the appropriate directories.
+
 ***
 
