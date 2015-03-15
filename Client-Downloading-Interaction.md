@@ -10,9 +10,13 @@ riceDB as well as information about the vanilla configuration files that the pro
 * .[program]-rice - a folder created in a users home(~/) directory that contains all active and nonactive rices. All nonactive folders will be named the rices name, and contain a sysinfo.json and and all configuration files. The active folder will only contain a sysinfo.json. In addition to these folders there will be a file called active which will contain the name of the folder which is active.
 
 ##There are two way in which the client will be called:
-* Using a program name, e.g. rice i3
+* Using a program name, 
+
+  e.g. ```rice i3```
   A number of screenshots will be brought up for i3. The user can browse for themes for his i3. This may be sorted by downloads.
-* Using a program name and a specific config name, e.g. rice i3 logos-default
+* Using a program name and a specific config name, 
+
+  e.g. ```rice i3 logos-default```
   The client will install the theme "logos-default" for i3. 
 
 ###In the first process the client will:
