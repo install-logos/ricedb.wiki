@@ -7,7 +7,7 @@ Certain files will be referenced in this document that will be listed and define
 * index.json - a primary index file which contains a list of all available software in the 
 riceDB as well as information about the vanilla configuration files that the program needs.
 * sysinfo.json - a json which contains information about extra configs that a rice has which are not default and the locations they should be moved to, e.g. if a config for i3 referred to a wallpaper.png that wallpaper.png would be in sysinfo.json
-* .[program]-rice - a folder created in a users home(~/) directory that contains all active and nonactive rices. All nonactive folders will be named the rices name, and contain a sysinfo.json and and all configuration files. The active folder will only contain a sysinfo.json. In addition to these folders there will be a file called active which will contain the name of the folder which is active
+* .[program]-rice - a folder created in a users home(~/) directory that contains all active and nonactive rices. All nonactive folders will be named the rices name, and contain a sysinfo.json and and all configuration files. The active folder will only contain a sysinfo.json. In addition to these folders there will be a file called active which will contain the name of the folder which is active.
 
 There are two way in which the client will be called:
 1. Using a program name, e.g. rice i3
