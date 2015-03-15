@@ -1,10 +1,10 @@
 # Page of Ideas
-### File Transfer and Unpacking
+## File Transfer and Unpacking
 * Each 'Rice' is packed as a tar.xz on the server.
 * Client downloads tar, gets unpacked to '.[softwareName]-rices' folder (or similar)
 * Client can then make that 'Rice' active, config files get moved accordingly, 'Active Rices' tracking method, whatever is decided upon with that, gets updated so that the users software knows what 'Rices' are active.
 
-### General Program Format Tree
+## General Program Format Tree
 
 Trying to get an idea of the format followed for our 'Rices'.
 ```
@@ -25,3 +25,13 @@ Trying to get an idea of the format followed for our 'Rices'.
             [non-core-files]
                 [otherFile]
 ```
+
+## User Interaction With The Program
+### Commands The User Can Issue:
+* rice [software][rice]
+* rice [software]
+
+
+riceDB [Software] -> Valid Software? -> List Rices -> Select/Confirm Rice -> Download
+
+riceDB [Software, Rice] -> Software Valid? -> Search Software for Rice -> Rice Valid? -> Confirm Rice -> Download
