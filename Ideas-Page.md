@@ -3,7 +3,7 @@
 
 Trying to get an idea of the format followed for our 'Rices'.
 
-`[RiceDex] - List Of All Software And Software Profiles
+[RiceDex] - List Of All Software And Software Profiles
     [software-name]
         [rice0]
             [core-files]
@@ -12,4 +12,4 @@ Trying to get an idea of the format followed for our 'Rices'.
                 [config2]
                 [config3]
             [non-core-files]
-                [otherFile]`
+                [otherFile]
