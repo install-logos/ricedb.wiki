@@ -10,8 +10,8 @@ riceDB as well as information about the vanilla configuration files that the pro
 * .[program]-rice - a folder created in a users home(~/) directory that contains all active and nonactive rices. All nonactive folders will be named the rices name, and contain a sysinfo.json and and all configuration files. The active folder will only contain a sysinfo.json. In addition to these folders there will be a file called active which will contain the name of the folder which is active.
 
 There are two way in which the client will be called:
-1. Using a program name, e.g. rice i3
-2. Using a program name and a specific config name, e.g. rice i3 logos-default
+* Using a program name, e.g. rice i3
+* Using a program name and a specific config name, e.g. rice i3 logos-default
 
 In the first process the client will:
 1. Run search.py: this will query a file called index.json. Index.json contains a list of all programs for which the riceDB has configuration files for. Search.py will indicate whether or not the specified program is contained within the database. If it is not, it will try to return a list of close matches which will be displayed to the user. If it is, it will show a name/description of the program the user specified and let them choose Y/N. Once the user selects Yes, the program will then display a list of all available rices for that software, sorted by popularity or some factor that is tbd. The user may then select the rice he wants.
