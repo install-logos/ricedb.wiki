@@ -6,6 +6,8 @@ _Please Note: This Wiki is a work in progress, much like our program._
 
 RiceDB is a python program in development for lo/g/os. It will be able download riced configuration files from external servers, and install them into selected directories, as selected by the user.
 
+You will be able to install this on any distro. 
+
 ***
 
 ### Wiki Contents:
