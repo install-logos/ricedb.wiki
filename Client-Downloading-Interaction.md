@@ -1,4 +1,4 @@
-#This is an outline of the process which the client will use when requested by the user to rice a given program. 
+##This is an outline of the process which the client will use when requested by the user to rice a given program. 
 
 ##Certain files will be referenced in this document that will be listed and defined here:
 * client - the riceDB program being run by the user
