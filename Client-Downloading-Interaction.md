@@ -11,7 +11,9 @@ riceDB as well as information about the vanilla configuration files that the pro
 
 ##There are two way in which the client will be called:
 * Using a program name, e.g. rice i3
+  A number of screenshots will be brought up for i3. The user can browse for themes for his i3. This may be sorted by downloads.
 * Using a program name and a specific config name, e.g. rice i3 logos-default
+  The client will install the theme "logos-default" for i3. 
 
 ###In the first process the client will:
 Run search.py: this will query a file called index.json. Index.json contains a list of all programs for which the riceDB has configuration files for. Search.py will indicate whether or not the specified program is contained within the database. If it is not, it will try to return a list of close matches which will be displayed to the user. If it is, it will show a name/description of the program the user specified and let them choose Y/N. Once the user selects Yes, the program will then display a list of all available rices for that software, sorted by popularity or some factor that is tbd. The user may then select the rice he wants.
