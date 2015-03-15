@@ -8,22 +8,46 @@
 
 Trying to get an idea of the format followed for our 'Rices'.
 ```
-[RiceDex] - List Of All Software And Software Profiles
+[RiceDB]
     [userName.conf] - User config, tracks installed and active software:rices
         active:
             software1:rice3
         non-active:
             software1:rice1
             software2:rice2
-    [software-name] - Software INDEX
-        [rice0]
-            [core-files]
-                [sysinfo.json]
-                [config1]
-                [config2]
-                [config3]
-            [non-core-files]
-                [otherFile]
+    [RiceDex.json]
+	{
+	   "i3":{
+		  "Name":"i3",
+		  "Description":"A superior tiling WM",
+		  "packages":{
+			 "A": {
+				"Name":"A",
+				"Description":"...",
+				"Images":[
+				   "1.jpg",
+				   "2.jpg",
+				   "3.jpg"
+				],
+				"Github Repository":"..."
+			 },
+			 "B": {
+				"Name":"B",
+				"Description":"...",
+				"Images":[
+				   "1.jpg",
+				   "2.jpg",
+				   "3.jpg"
+				],
+				"Github Repository":"..."
+			 }
+		  }
+	   },
+	   "shittywm":{
+		  "Name":"shittywm",
+		  "Description":"An inferior tiling WM"
+	   }
+	}
 ```
 
 ## User Interaction With The Program
