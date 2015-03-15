@@ -61,4 +61,4 @@ riceDB [Software] -> Valid Software? -> List Rices -> Select/Confirm Rice -> Dow
 riceDB [Software, Rice] -> Software Valid? -> Search Software for Rice -> Rice Valid? -> Confirm Rice -> Download
 
 ## Soup
-Easily allow config makers to package and upload their configs to the RiceDB database for everyone to use. 
+Program to easily allow config makers to package and upload their configs to the RiceDB database for everyone to use. 
