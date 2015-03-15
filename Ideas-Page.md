@@ -59,3 +59,6 @@ Trying to get an idea of the format followed for our 'Rices'.
 riceDB [Software] -> Valid Software? -> List Rices -> Select/Confirm Rice -> Download
 
 riceDB [Software, Rice] -> Software Valid? -> Search Software for Rice -> Rice Valid? -> Confirm Rice -> Download
+
+## Soup
+Easily allow config makers to package and upload their configs to the RiceDB database for everyone to use. 
