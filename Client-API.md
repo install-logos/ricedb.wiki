@@ -14,11 +14,4 @@
   1. Download - Downlads the zipped package from the given url
   2. Unzip - Unzips the downloaded package into .rdb/[program name]/ in the folder [rice name]
 
-### Package - A rice with metadata
-* init - rice name and program name
-* Functions:
-  1. Switch in - Switches in the rice files based on given metadata
-  2. Switch out - Switches out the rice files based on given metadata
-
-
 
