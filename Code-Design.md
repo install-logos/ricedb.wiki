@@ -1,6 +1,12 @@
-         View   --> `Renderer` class, responsible for displaying things.  Either TUI or CLI and provides a `prompt` interface.
+         View   --> `Renderer` class, responsible for displaying things.  Either TUI or CLI
+                     and provides a `prompt` interface.
      Controller --> `Rice` class, interacts with the user and relays responses to the Model.
-         Model  --> `Query`, `Package`, `Installer` classes.  `Query` finds `Package`s, `Package`s create `Installer`s and `Installer`s install the rice.  Each of them is agnostic to the other.  This means the `Package` class doesn't know or care if the rice is already installed.  The `Installer` class handles downloading and installing the package given a URL, and never tries to search for a package via any means.
+         Model  --> `Query`, `Package`, `Installer` classes.  `Query` finds `Package`s,
+                    `Package`s create `Installer`s and `Installer`s install the rice. 
+                     Each of them is agnostic to the other.  This means the `Package` class 
+                     doesn't know or care if the rice is already installed.  The `Installer`
+                     class handles downloading and installing the package given a URL, and never 
+                     tries to search for a package via any means.
 
 A typical flow would be:
 
